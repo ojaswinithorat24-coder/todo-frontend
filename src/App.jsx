@@ -6,7 +6,7 @@ function App() {
   const [todos, setTodos] = useState([]);
   const [title, setTitle] = useState("");
 
-  const API = "http://127.0.0.1:8000";
+  const API = "https://python-backend-usd2.onrender.com";
 
   const fetchTodos = async () => {
     try {
